@@ -2,7 +2,7 @@
 
 # Привет, я Даниил (`Frist`) 👋
 
-**Linux SysAdmin · Python / Backend Developer · DevOps · ML**
+**Linux SysAdmin · Fullstack & Python Developer · DevOps · ML**
 
 [![Location](https://img.shields.io/badge/Location-Moscow%2C%20Russia-0f172a?style=for-the-badge)](https://github.com/Frist6361)
 [![Email](https://img.shields.io/badge/Email-babind777%40gmail.com-ea580c?style=for-the-badge&logo=gmail&logoColor=white)](mailto:babind777@gmail.com)
@@ -15,7 +15,8 @@
 ### 🧑‍💻 О себе
 
 - 🖥️ Системный администратор и разработчик-самоучка (**Linux**, **Docker**, **PostgreSQL**)
-- 🐍 Основной язык — **Python**; для задач, где важна скорость — **Java** и **Rust**, также знаком с **Node.js**
+- 🐍 Основной язык бэкенда — **Python**; для задач, где важна скорость — **Java** и **Rust**, также работаю с **Node.js**
+- 🎨 Фронтенд: **HTML / CSS / JavaScript**, **TypeScript**, **React**, **Next.js**, **Vue**
 - 🤖 Работаю с **ML / нейросетями**: обучение и дообучение моделей на **PyTorch** и **TensorFlow**
 - 🎵 Сейчас разрабатываю собственный полноценный **музыкальный плеер**
 - ⚡ Быстро учусь и разбираюсь в новых технологиях с нуля
@@ -35,6 +36,14 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <br />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
   <br />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
